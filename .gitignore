@@ -25,8 +25,8 @@ ut*/notes.txt
 !ut3/tep3/*.md
 !ut3/pop3/*.md
 !ut4/tep4/*.md
-# !ut4/tei4/*.md
-# !ut4/tei4/images
+!ut4/tei4/*.md
+!ut4/tei4/images
 # !ut4/pop4/*.md
 # !ut4/popr4/*.md
 # !ut5/tep5/*.md
